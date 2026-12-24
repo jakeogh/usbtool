@@ -4,19 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "usbtool"
-version = "1!0.0.1798138235"
+version = "1!0.0.1798141998"
 description = "lookup usb tty device path by device id"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "sh",
-    "asserttool @ git+https://github.com/jakeogh/asserttool@2b030c889bcc78a778380d99ec9a16db0c1d2f97",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@c1ff858e2c8d3de959747650934f48bfbe98777d",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@654c8b182bb8abe07e62c80531b562d5a742fdaf",
     "eprint @ git+https://github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
-    "serialtool @ git+https://github.com/jakeogh/serialtool@0d9e430d6ad7e5a2213c25f37d20ff510bbafe88",
-    "timetool @ git+https://github.com/jakeogh/timetool@3ba64322b7fe593b9de7d1f581c53caab151edbd",
+    "serialtool @ git+https://github.com/jakeogh/serialtool@2b677d00f7c62140a7a78c82bd22000ccb9188ff",
+    "timetool @ git+https://github.com/jakeogh/timetool@ec63b8d719d8c97869bcfdf2f66bd511ada1ce20",
 ]
 license = "ISC"
 requires-python = ">=3.11"
