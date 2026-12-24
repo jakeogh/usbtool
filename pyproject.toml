@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "usbtool"
-version = "1!0.0.1798151263"
+version = "1!0.0.1798151290"
 description = "lookup usb tty device path by device id"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -16,7 +16,7 @@ dependencies = [
     "clicktool @ git+https://github.com/jakeogh/clicktool@175e3d4e9621c10d2077ca3ee61fc495edcddcbb",
     "eprint @ git+https://github.com/jakeogh/eprint@9bab85ad76591b2d491a08b29b6b541918bb5453",
     "serialtool @ git+https://github.com/jakeogh/serialtool@e7b7c5931c0e380a617c34ef067bc72af9de6e8d",
-    "timetool @ git+https://github.com/jakeogh/timetool@c2787935324bd2c07134378e4bb910c349dc1b69",
+    "timetool @ git+https://github.com/jakeogh/timetool@14697c5bd321d047037d898467297d4758c45bee",
 ]
 license = "ISC"
 requires-python = ">=3.11"
